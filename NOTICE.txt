@@ -1,0 +1,7 @@
+Unofficial, AI-assisted NeoForge adaptation of Title Fix by DuncanRuns (MIT).
+Exact original: https://modrinth.com/mod/title-fix-mod/version/LR1jneCC
+Exact MIT branch checkout: https://github.com/DuncanRuns/Title-Fix-Mod/tree/bdf9b6fc5a35bfde3f0dcb3caf6da73752f16731
+Original title/subtitle clearing and original default title timings retained.
+Added behavior: clear the old actionbar text, animation flag and remaining time
+at normal client-world teardown, not ordinary title clear or ongoing play.
+No network interception, external services, auth or save edits; no upstream art bundled.

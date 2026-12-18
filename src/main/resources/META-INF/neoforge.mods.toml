@@ -1,0 +1,24 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="MIT"
+[[mods]]
+modId="title_fix"
+version="1.0.1-alpha.1"
+displayName="Title Fix (Unofficial NeoForge Port)"
+authors="DuncanRuns (original), Hari_Porter (unofficial NeoForge adaptation)"
+displayURL="https://modrinth.com/mod/title-fix-mod/version/LR1jneCC"
+description="Clears stale titles, subtitles and actionbar text at native client world teardown while leaving current-session overlays alone."
+[[dependencies.title_fix]]
+modId="neoforge"
+type="required"
+versionRange="[21.1.268]"
+ordering="NONE"
+side="CLIENT"
+[[dependencies.title_fix]]
+modId="minecraft"
+type="required"
+versionRange="[1.21.1]"
+ordering="NONE"
+side="CLIENT"
+[[mixins]]
+config="title-fix.mixins.json"
